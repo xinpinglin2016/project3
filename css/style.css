@@ -16,6 +16,10 @@ main:{
   with: 600px;
 }
 
+#welcome{
+  min-height: 80vh;
+}
+
 #projects {
   display: grid;
   grid-template-columns: 1fr 1fr;

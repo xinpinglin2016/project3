@@ -6,10 +6,24 @@
 body{
   background-color:green;
   font-family:  "Changa One", sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main:{
+  flex:1;
+  with: 600px;
+}
+
+#projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  
 }
 
 h1,h2{
-  font-family:
+  font-family:"Oswald";
 }
 
 figure img{

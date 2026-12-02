@@ -28,6 +28,7 @@ main:{
 
 h1,h2{
   font-family:"Oswald";
+  padding: 20px;
 }
 
 figure img{
